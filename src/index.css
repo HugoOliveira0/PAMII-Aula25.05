@@ -1,0 +1,103 @@
+.root-font{font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;}
+:root{
+  --bg:#f4f5f7;
+  --accent:#6d0c0c;
+  --card:#856957;
+  --card-2:#a88b7b;
+  --muted:#ffffff;
+  --text:#2e2e2e;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(180deg, #fafafa 0%, var(--bg) 100%);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+.box{
+  background:var(--accent);
+  color:var(--muted);
+  padding:18px 0;
+  text-align:center;
+}
+
+.texto{
+  font-size:28px;
+  font-weight:700;
+  letter-spacing:1px;
+  margin:0 auto;
+  max-width:980px;
+  color:var(--muted);
+}
+
+.lista{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:22px;
+  max-width:1100px;
+  margin:28px auto;
+  padding:0 16px 40px;
+}
+
+.box-signo{
+  background:linear-gradient(180deg,var(--card) 0%, var(--card-2) 100%);
+  color:var(--muted);
+  border-radius:10px;
+  padding:12px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  box-shadow:0 6px 18px rgba(31,31,31,0.12);
+  border:1px solid rgba(0,0,0,0.06);
+  min-height:260px;
+  transition:transform .18s ease, box-shadow .18s ease;
+}
+
+.box-signo:hover{
+  transform:translateY(-6px);
+  box-shadow:0 18px 32px rgba(31,31,31,0.18);
+}
+
+.imagem-signo{
+  width:100%;
+  max-width:160px;
+  height:140px;
+  background:#fff;
+  object-fit:contain;
+  border-radius:6px;
+  border:1px solid rgba(0,0,0,0.06);
+  padding:10px;
+  margin:6px 0 12px;
+}
+
+.nome-signo{
+  font-weight:800;
+  font-size:20px;
+  text-transform:capitalize;
+  margin-top:6px;
+  text-align:center;
+}
+
+.periodo-nascimento{
+  font-size:14px;
+  margin-top:auto;
+  background:rgba(0,0,0,0.06);
+  color:var(--muted);
+  padding:8px 14px;
+  width:100%;
+  border-radius:6px;
+  text-align:center;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,0.03);
+}
+
+@media (max-width:520px){
+  .texto{font-size:20px}
+  .imagem-signo{height:110px}
+}
+
+/* small utility */
+.center{display:flex;align-items:center;justify-content:center}
